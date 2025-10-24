@@ -1,0 +1,10 @@
+links:
+  - keywords: ["example1", "サンプル1"]
+    url: "https://example1.com"
+    note: "サンプルリンク1"
+  - keywords: ["example2", "サンプル2"]
+    url: "https://example2.com"
+    note: "サンプルリンク2"
+  - keywords: ["example3", "サンプル3"]
+    url: "https://example3.com"
+    note: "サンプルリンク3"
